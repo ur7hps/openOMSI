@@ -29,7 +29,7 @@ export function AddonsPage() {
     call('open_url', { url: leaving.homepage }).catch((e) => toast(e.message, 'error'));
   };
   return html`
-    <${PageHead} title="Add-ons" text="Projects made for openOMSI by others. Their own websites say what they do and how to get them." />
+    <${PageHead} title="Add-ons" text="Projects for GLORY OMSI by other creators. Their own websites say what they do and how to get them." />
     ${error && html`<${Notice} kind="danger">
       <div class="stack">
         <span>${t('The add-on list could not be loaded. Check the internet connection and try again.')}</span>
@@ -55,7 +55,7 @@ export function AddonsPage() {
     ${leaving && html`<${Dialog} title="Open the website?" onClose=${() => setLeaving(null)} footer=${html`
         <${Button} label="Cancel" onClick=${() => setLeaving(null)} />
         <${Button} kind="primary" icon="external" label="Open website" onClick=${open} />`}>
-      <p class="dim">${t('Opens {site} in your browser. The website is not part of openOMSI.', { site: new URL(leaving.homepage).host })}</p>
+      <p class="dim">${t('Opens {site} in your browser. The website is not part of GLORY OMSI.', { site: new URL(leaving.homepage).host })}</p>
     </${Dialog}>`}
   `;
 }
