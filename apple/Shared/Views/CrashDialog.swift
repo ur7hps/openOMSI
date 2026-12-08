@@ -20,7 +20,7 @@ struct CrashReport: Decodable, Equatable {
         var shown = 0
         while shown < lines.count, encode(body(Array(lines.suffix(shown + 1)))).count <= 6500 { shown += 1 }
         let title = "Crash: \(String(what.prefix(80)))"
-        return "https://github.com/openOMSI-org/openOMSI/issues/new?title=\(encode(title))&body=\(encode(body(Array(lines.suffix(shown)))))"
+        return "https://github.com/ur7hps/openOMSI/issues/new?title=\(encode(title))&body=\(encode(body(Array(lines.suffix(shown)))))"
     }
 
     private func encode(_ s: String) -> String {
