@@ -8,5 +8,5 @@
   </defs>
   <rect width="1024" height="1024" fill="url(#background)"/>
   <path d="M56 272 C154 126 316 66 512 66 C708 66 870 126 968 272" fill="none" stroke="#E3C16F" stroke-opacity=".48" stroke-width="8" stroke-linecap="round"/>
-  <image href="../../logos/glory-omsi-banner.jpg" x="12" y="352" width="1000" height="334" preserveAspectRatio="xMidYMid meet"/>
+  <image href="../../logos/glory-omsi-banner.svg" x="12" y="352" width="1000" height="334" preserveAspectRatio="xMidYMid meet"/>
 </svg>
