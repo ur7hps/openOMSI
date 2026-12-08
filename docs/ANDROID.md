@@ -1,6 +1,6 @@
-# openOMSI on Android
+# GLORY OMSI on Android
 
-openOMSI runs on Android phones and tablets. It is the same game as on a computer: the same renderer, simulation, scripts, maps, buses and mods. This page explains how to install it, how the touch controls work and where the files go.
+GLORY OMSI runs on Android phones and tablets. It is the same game as on a computer: the same renderer, simulation, scripts, maps, buses and mods. This page explains how to install it, how the touch controls work and where the files go.
 
 ## Requirements
 
@@ -8,21 +8,21 @@ openOMSI runs on Android phones and tablets. It is the same game as on a compute
 |---|---|
 | Android | 8.0 or newer |
 | Processor | arm64 |
-| Graphics | Vulkan 1.1 (without Vulkan, openOMSI tries OpenGL ES 3) |
+| Graphics | Vulkan 1.1 (without Vulkan, GLORY OMSI tries OpenGL ES 3) |
 | OMSI 2 | A complete copy of a PC installation of OMSI 2 |
 
-openOMSI does not include OMSI 2's content. You copy your own OMSI 2 folder onto the device.
+GLORY OMSI does not include OMSI 2's content. You copy your own OMSI 2 folder onto the device.
 
 ## Install
 
 1. Download the APK. The newest stable one is always at `releases/latest/download/openOMSI-android.apk` on the project's GitHub page.
 2. Open the APK. When Android asks, allow installing apps from this source.
-3. Start openOMSI. When Android asks, allow **access to all files**.
-   If you missed it: **Android Settings → Apps → openOMSI → Permissions → Files and media → Allow management of all files**.
+3. Start GLORY OMSI. When Android asks, allow **access to all files**.
+   If you missed it: **Android Settings → Apps → GLORY OMSI → Permissions → Files and media → Allow management of all files**.
    The game reads thousands of OMSI 2 files by path. Without this permission it can only read its own folder.
 4. Copy the **whole OMSI 2 folder** from a PC onto the device: the folder that holds `Omsi.exe`, `maps` and `Vehicles`. Use a USB cable, a file manager or a USB stick.
    Put it at `openOMSI/OMSI 2` in the internal storage.
-5. Open the launcher. openOMSI finds the folder by itself if it lies in `openOMSI/`, `Download/`, `Games/` or at the top of the internal storage.
+5. Open the launcher. GLORY OMSI finds the folder by itself if it lies in `openOMSI/`, `Download/`, `Games/` or at the top of the internal storage.
    Anywhere else: open **Setup → Browse**, pick the folder, then **Use this folder → Save**.
 
 > **Note:** The microphone permission is asked only when you first switch on voice chat. The microphone is used only while a talk button is held.
@@ -173,7 +173,7 @@ The wheel's turn follows **Wheel rotation** and **Full lock at** on the same pag
 | Switches for testing | `openOMSI/env.txt` |
 | Settings, profiles, sessions, `game.log` | The app's private folder |
 
-If openOMSI cannot write to the internal storage (no permission yet), it uses its own folder under `Android/data/` instead.
+If GLORY OMSI cannot write to the internal storage (no permission yet), it uses its own folder under `Android/data/` instead.
 
 **Gallery apps.** Every folder in `openOMSI/` except `Screenshots`, and the OMSI 2 folder wherever it is, gets an empty `.nomedia` file. This keeps the thousands of textures out of gallery apps. They are game content, not photos: deleting them turns buses white. A gallery that listed them before may need a while, or a restart of the device, to forget them.
 
@@ -198,8 +198,8 @@ Everything can be changed on the launcher's **Settings** page. When the frame ra
 
 1. When the launcher starts, it looks for a newer release. Choose the channel (Stable or Beta) under **Settings → General → Updates**.
 2. Press **Update now**. The launcher downloads the APK and hands it to Android's installer.
-3. The first time, Android asks you to allow openOMSI to install apps.
-4. Android asks "Do you want to update this app?". **Update** replaces openOMSI and starts it again. **Cancel** returns to the launcher, not updated.
+3. The first time, Android asks you to allow GLORY OMSI to install apps.
+4. Android asks "Do you want to update this app?". **Update** replaces GLORY OMSI and starts it again. **Cancel** returns to the launcher, not updated.
 
 The APK must be signed with the same key as the installed app. Release builds are.
 
@@ -209,7 +209,7 @@ If a start crashed before the launcher appeared, the next start looks for an upd
 
 - **Logs:** `game.log` is in the app's private folder; with a computer attached, `adb logcat -s openOMSI` shows the same lines live.
 - **Crashes:** see `openOMSI/crash.log`.
-- **Black picture or grey previews on Adreno 6xx to 8xx chips:** these drivers can corrupt the shader cache. After a run on such a chip, openOMSI throws the cache away and builds the shaders again on the next start. That start takes longer.
+- **Black picture or grey previews on Adreno 6xx to 8xx chips:** these drivers can corrupt the shader cache. After a run on such a chip, GLORY OMSI throws the cache away and builds the shaders again on the next start. That start takes longer.
 - **Testing switches:** `openOMSI/env.txt` takes the `OMSI_*` switches a computer takes from its environment, one `NAME=value` per line. For example `OMSI_UPDATE_URL=file:///sdcard/…/release.json` tries an update from a local release description. See [Environment variables](DEBUG_FLAGS.md).
 
 For anything else, see [Troubleshooting](TROUBLESHOOTING.md).
