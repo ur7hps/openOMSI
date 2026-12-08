@@ -14,8 +14,8 @@ dedicated server; the compatibility goal is to keep the original client unmodifi
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logos/openomsi-wordmark-light.svg">
-    <img alt="openOMSI" src="assets/logos/openomsi-wordmark-dark.svg" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logos/glory-omsi-wordmark-light.svg">
+    <img alt="GLORY OMSI" src="assets/logos/glory-omsi-wordmark-dark.svg" width="420">
   </picture>
 </p>
 
