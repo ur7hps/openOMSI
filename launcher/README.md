@@ -1,6 +1,6 @@
 # The desktop launcher
 
-openOMSI's launcher for Windows, macOS and Linux: a [Tauri 2](https://tauri.app) window whose
+GLORY OMSI's launcher for Windows, macOS and Linux: a [Tauri 2](https://tauri.app) window whose
 page (`ui/`) puts the duty together - map, bus, line and tour or a free drive, start time,
 date, season, weather and traffic - and keeps the driver's profile, the settings, the key
 bindings, the mods and the running games. Android shows the same page in a web view over the
@@ -21,7 +21,7 @@ window-free model `crates/omsi-launcher-model`. The game has no launcher window 
   (`ui/vendor/README.md` lists the third-party files). `js/pages/*.js` are the pages,
   `js/ui.js` the controls, `js/data.js` the duty and the content, `styles.css` the look.
 * Tauri comes from the organisation's fork,
-  [openOMSI-org/tauri-openomsi](https://github.com/openOMSI-org/tauri-openomsi) (branch
+  [GLORY OMSI-org/tauri-openomsi](https://github.com/openOMSI-org/tauri-openomsi) (branch
   `openomsi/v2`, see its `OPENOMSI.md`): the webview behaves as an application rather than a
   browser tab (no reload, print, find or history keys, no browser menu), the window is shown
   with its first page instead of white, and WebKitGTK's blank window on NVIDIA is avoided.
