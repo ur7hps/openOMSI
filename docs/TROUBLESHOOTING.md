@@ -1,6 +1,6 @@
 # Troubleshooting
 
-What to do when openOMSI does not start, runs slowly or behaves oddly, where the logs are, how to
+What to do when GLORY OMSI does not start, runs slowly or behaves oddly, where the logs are, how to
 check your content, and how to report a bug.
 
 ## Common problems
@@ -41,16 +41,16 @@ For exact measurements, see [Command line](COMMAND_LINE.md#measuring-performance
 
 ## A version does not start
 
-openOMSI repairs a start that breaks on its own. When started (a double click, the launcher), it
+GLORY OMSI repairs a start that breaks on its own. When started (a double click, the launcher), it
 first starts a small watcher without a window. If the launcher crashes, ends on an error, or has
 not drawn its first frames after two minutes, the watcher steps in. It does so when that version
 never started on this computer, or failed twice in a row:
 
 1. A newer release, when there is one, is downloaded and installed (its program must start before
-   it replaces anything), and openOMSI starts again.
+   it replaces anything), and GLORY OMSI starts again.
 2. Else the version the last update replaced is put back. It is kept until the new version has
    started well once.
-3. Else openOMSI starts once more in **safe mode**.
+3. Else GLORY OMSI starts once more in **safe mode**.
 4. Else a message says what to do: download the latest release, and where the log is.
 
 Each step is told in a message box. A version that failed is never installed again on this
@@ -170,7 +170,7 @@ The findings go to the terminal as one JSON line. No window opens. See
 
 ### A whole installation
 
-When you build openOMSI from source, `omsi-check` loads every content file of an installation and
+When you build GLORY OMSI from source, `omsi-check` loads every content file of an installation and
 reports what failed (see [Building from source](BUILDING.md)):
 
 ```bash
