@@ -1,4 +1,4 @@
-# GLORY OpenOMSI Server
+# GLORY OMSI — Server Development
 
 A server-focused development fork of [openOMSI](https://github.com/openOMSI-org/openOMSI).
 The goal is to extend the dedicated-server runtime while keeping the unmodified OpenOMSI
