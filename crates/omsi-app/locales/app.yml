@@ -4172,13 +4172,13 @@ _version: 2
 "openOMSI {version} is available":
   en: "GLORY OMSI {version} is available"
 "Sessions and servers are run by players, not by openOMSI. The host receives your driver name, network address, chat and voice, and may keep logs.":
-  en: "Sessions and servers are run by players, not by openOMSI. The host receives your driver name, network address, chat and voice, and may keep logs."
+  en: "Sessions and servers are run by players, not by GLORY OMSI. The host receives your driver name, network address, chat and voice, and may keep logs."
 "As the host, your game receives your players' driver names, network addresses, chat and voice. You are responsible for what you keep of it, such as logs and bans.":
   en: "As the host, your game receives your players' driver names, network addresses, chat and voice. You are responsible for what you keep of it, such as logs and bans."
 "Community server":
   en: "Community server"
 "Run by openOMSI":
-  en: "Run by GLORY OMSI"
+  en: "Run by OpenOMSI"
 "Send servers an identifier for bans":
   en: "Send servers an identifier for bans"
 "Made from this computer's ID, different for each server owner, so servers cannot match you with each other. Some servers turn away players without it.":
@@ -5292,7 +5292,7 @@ _version: 2
 "In the Finder, select it in the sidebar, then Files.":
   en: "In the Finder, select it in the sidebar, then Files."
 "Drag the OMSI 2 folder onto openOMSI.":
-  en: "Drag the OMSI 2 folder onto openOMSI."
+  en: "Drag the OMSI 2 folder onto GLORY OMSI."
 "From a Windows PC":
   en: "From a Windows PC"
 "Install Apple Devices from the Microsoft Store (or iTunes).":
@@ -8500,7 +8500,7 @@ _version: 2
 "Open the website?":
   en: "Open the website?"
 "Opens {site} in your browser. The website is not part of openOMSI.":
-  en: "Opens {site} in your browser. The website is not part of openOMSI."
+  en: "Opens {site} in your browser. The website is not part of GLORY OMSI."
 "Flashlight on":
   en: "Flashlight on"
 "Flashlight off":
@@ -8784,7 +8784,7 @@ _version: 2
 "NVIDIA DLSS runtime (optional)":
   en: "NVIDIA DLSS runtime (optional)"
 "Not included with openOMSI. Installs NVIDIA's own DLLs only after your approval. Windows, NVIDIA RTX and a game restart required.":
-  en: "Not included with openOMSI. Installs NVIDIA's own DLLs only after your approval. Windows, NVIDIA RTX and a game restart required."
+  en: "Not included with GLORY OMSI. Installs NVIDIA's own DLLs only after your approval. Windows, NVIDIA RTX and a game restart required."
 "Checking NVIDIA DLSS files…":
   en: "Checking NVIDIA DLSS files…"
 "NVIDIA DLSS runtime is installed.":
@@ -8943,7 +8943,7 @@ _version: 2
 "Its files, settings and saved data are deleted.":
   en: "Its files, settings and saved data are deleted."
 "Reviewed, open source plugins of the openOMSI plugin catalog.":
-  en: "Reviewed, open source plugins of the GLORY OMSI plugin catalog."
+  en: "Reviewed, open source plugins of the OpenOMSI plugin catalog."
 "Plugins run code in your game. The catalog's plugins are open source and read by the openOMSI maintainers before they are added; you can read the code first.":
   en: "Plugins run code in your game. The catalog's plugins are open source and read by the GLORY OMSI maintainers before they are added; you can read the code first."
 "A profile keeps every key and every controller setting. Before each drive the launcher switches to the bus's own profile, or to the default one.":
@@ -9205,15 +9205,15 @@ _version: 2
 "{name} suggests plugins":
   en: "{name} suggests plugins"
 "The server suggests these plugins of the openOMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox.":
-  en: "The server suggests these plugins of the GLORY OMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox."
+  en: "The server suggests these plugins of the OpenOMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox."
 "Not in the catalog, so not offered: {list}":
   en: "Not in the catalog, so not offered: {list}"
 "OMSI 2 from Steam":
   en: "OMSI 2 from Steam"
 "Your own copy, from your Steam account":
   en: "Your own copy, from your Steam account"
-"Sign in with the Steam app on your phone: the OMSI 2 and the DLC on your account are downloaded from Steam into a folder of their own. No password is typed into openOMSI.":
-  en: "Sign in with the Steam app on your phone: the OMSI 2 and the DLC on your account are downloaded from Steam into a folder of their own. No password is typed into openOMSI."
+"Sign in with the Steam app on your phone: the OMSI 2 and the DLC on your account are downloaded from Steam into a folder of their own. No password is typed into GLORY OMSI.":
+  en: "Sign in with the Steam app on your phone: the OMSI 2 and the DLC on your account are downloaded from Steam into a folder of their own. No password is typed into GLORY OMSI."
 "Sign in with a QR code":
   en: "Sign in with a QR code"
 "Open the Steam app on your phone, tap the Steam Guard button, then on the QR code button, and point it at this code. The code changes now and then; the one shown is always the right one.":
