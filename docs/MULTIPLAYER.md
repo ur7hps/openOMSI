@@ -13,7 +13,7 @@ This page is for players. To run a server that is always on, see [Dedicated serv
 | Switch rooms without leaving the game | In the game: `Esc` → **Multiplayer...** |
 | Start from a script or shortcut | `--lan-host` and `--lan-join` on the command line ([below](#command-line)). |
 
-Windows, macOS and Linux players play together. Every player needs the same version of openOMSI: a game of another network protocol version is turned away with a message saying so.
+Windows, macOS and Linux players play together. Every player needs the same version of GLORY OMSI: a game of another network protocol version is turned away with a message saying so.
 
 ## Host a session
 
@@ -226,7 +226,7 @@ To see how much space multiplayer downloads take, or to clear them, open **Troub
 
 ### Plugins a server suggests
 
-A server can suggest plugins of the openOMSI plugin catalog. When you select it in the launcher, the launcher shows those you do not have, as the catalog describes them, and you may install them or go on without. They come from the catalog, never from the server, and run in the sandbox; a server can never give a plugin full access to your computer. See [Suggested plugins](SERVER.md#suggested-plugins).
+A server can suggest plugins of the GLORY OMSI plugin catalog. When you select it in the launcher, the launcher shows those you do not have, as the catalog describes them, and you may install them or go on without. They come from the catalog, never from the server, and run in the sandbox; a server can never give a plugin full access to your computer. See [Suggested plugins](SERVER.md#suggested-plugins).
 
 ### Other players' buses
 
@@ -284,7 +284,7 @@ The full list of flags is in [Command line](COMMAND_LINE.md).
 - Buses and AI vehicles that are not installed on the joining game are left out of its world.
 
 **"both players need the same version"**
-The host and the joining game have different network protocol versions. Update both to the same openOMSI version.
+The host and the joining game have different network protocol versions. Update both to the same GLORY OMSI version.
 
 **"the session is full"**
 The host or server has reached its player limit.
