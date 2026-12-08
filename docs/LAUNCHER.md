@@ -1,6 +1,6 @@
 # Launcher
 
-The launcher is the window that opens when you start openOMSI: you put a drive together there,
+The launcher is the window that opens when you start GLORY OMSI: you put a drive together there,
 install mods, change keys and settings, and update the game. This page describes every screen
 and is the complete reference of every setting with its default.
 
@@ -145,7 +145,7 @@ Changes are saved as the line's `.ttl` and the trip's `.ttp` files in the conten
 
 ## Add-ons
 
-Projects made for openOMSI by others, with a link to each website. The list is read from [openOMSI-org/add-ons-list](https://github.com/openOMSI-org/add-ons-list) each time the page opens. See [Add-ons](ADDONS.md).
+Projects made for GLORY OMSI by others, with a link to each website. The list is read from [GLORY OMSI-org/add-ons-list](https://github.com/openOMSI-org/add-ons-list) each time the page opens. See [Add-ons](ADDONS.md).
 
 ## Controls
 
@@ -221,7 +221,7 @@ Where things are.
 
 Press **Save**. The page also shows the content folder (mods), the settings and logs folder
 (`~/.openomsi`), with buttons to open them. The OMSI 2 folder may be given with quotes, as
-`Omsi.exe`, or as a folder inside it. Unpacked into the OMSI 2 folder itself, openOMSI keeps its
+`Omsi.exe`, or as a folder inside it. Unpacked into the OMSI 2 folder itself, GLORY OMSI keeps its
 own content in an `openOMSI` folder there and never writes to the game's.
 
 On a phone: copy the whole OMSI 2 folder into `openOMSI/OMSI 2` in the internal storage (see
@@ -565,7 +565,7 @@ OMSI's own options.
 | Sync the weather with METAR (`metar_sync`) | locks the weather; see [Weather and seasons](WEATHER.md) | off |
 | Time speed (`time_speed`) | Real time, x2 to x30; not in multiplayer | Real time |
 
-`collision_objects` is taken from OMSI's own options when openOMSI starts the first time.
+`collision_objects` is taken from OMSI's own options when GLORY OMSI starts the first time.
 
 ## General settings
 
@@ -703,9 +703,9 @@ newer one, a dialog offers it.
 - During a drive the game looks a minute in and every hour. A newer version is downloaded in the
   background and a card over the navigator says so. The launcher installs it when the session
   ends (by itself with *Install updates without asking*, else it asks), never while a game runs.
-- A folder openOMSI cannot write to (Program Files, an app opened straight from Downloads on
+- A folder GLORY OMSI cannot write to (Program Files, an app opened straight from Downloads on
   macOS) is reported with what to do.
-- On Android the system's installer asks; **Update** replaces openOMSI and starts it again.
+- On Android the system's installer asks; **Update** replaces GLORY OMSI and starts it again.
 
 **Choose a version…** (Settings → General) lists the releases. Installing an older one turns the
 update check off so that it stays. Versions that did not start on this computer, or are known to
