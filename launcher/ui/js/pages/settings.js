@@ -203,7 +203,7 @@ function NvidiaDlssInstall() {
     <div class="setting-row full">
       <div class="stack" style="gap:10px">
         <${Name} label="NVIDIA DLSS runtime (optional)"
-          help="Not included with openOMSI. Installs NVIDIA's own DLLs only after your approval. Windows, NVIDIA RTX and a game restart required." />
+          help="Not included with GLORY OMSI. Installs NVIDIA's own DLLs only after your approval. Windows, NVIDIA RTX and a game restart required." />
         <p class="muted small" style="margin:0">${t(status == null ? 'Checking NVIDIA DLSS files…'
           : installed ? 'NVIDIA DLSS runtime is installed.'
           : status.upscaling ? 'DLSS is installed without frame generation. Install again to add it.'
