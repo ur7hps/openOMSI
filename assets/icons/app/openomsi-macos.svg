@@ -8,5 +8,5 @@
   </defs>
   <rect x="72" y="72" width="880" height="880" rx="190" fill="url(#background)"/>
   <rect x="82" y="82" width="860" height="860" rx="180" fill="none" stroke="#E3C16F" stroke-opacity=".42" stroke-width="7"/>
-  <image href="../../logos/glory-omsi-banner.jpg" x="82" y="352" width="860" height="287" preserveAspectRatio="xMidYMid meet"/>
+  <image href="../../logos/glory-omsi-banner.svg" x="82" y="352" width="860" height="287" preserveAspectRatio="xMidYMid meet"/>
 </svg>
