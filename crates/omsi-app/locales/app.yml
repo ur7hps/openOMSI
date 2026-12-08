@@ -1536,7 +1536,7 @@ _version: 2
 "TTData":
   en: "TTData"
 "TTData copied by the openOMSI launcher's timetable editor; its reset deletes this folder\\n":
-  en: "TTData copied by the openOMSI launcher's timetable editor; its reset deletes this folder\\n"
+  en: "TTData copied by the GLORY OMSI launcher's timetable editor; its reset deletes this folder\\n"
 "Take your hands off the wheel and your feet off the pedals (the wheel in the middle), then press Next.":
   en: "Take your hands off the wheel and your feet off the pedals (the wheel in the middle), then press Next."
 "Tap a .zip to install it":
@@ -1698,7 +1698,7 @@ _version: 2
 "on time":
   en: "on time"
 "openOMSI":
-  en: "openOMSI"
+  en: "GLORY OMSI"
 "placehof ":
   en: "placehof "
 "put their bus back on its wheels":
@@ -3090,11 +3090,11 @@ _version: 2
 "This bus takes parts from vehicle pack(s) that are not installed: {} (install them for its displays and devices)":
   en: "This bus takes parts from vehicle pack(s) that are not installed: {} (install them for its displays and devices)"
 "openOMSI {} could not be downloaded: {e}":
-  en: "openOMSI {} could not be downloaded: {e}"
+  en: "GLORY OMSI {} could not be downloaded: {e}"
 "openOMSI was not updated to {}: the installation was cancelled.":
-  en: "openOMSI was not updated to {}: the installation was cancelled."
-"openOMSI was not updated to {}: installing apps was not allowed for openOMSI (Settings → Apps → openOMSI → Install unknown apps).":
-  en: "openOMSI was not updated to {}: installing apps was not allowed for openOMSI (Settings → Apps → openOMSI → Install unknown apps)."
+  en: "GLORY OMSI was not updated to {}: the installation was cancelled."
+"openOMSI was not updated to {}: installing apps was not allowed for GLORY OMSI (Settings → Apps → GLORY OMSI → Install unknown apps).":
+  en: "GLORY OMSI was not updated to {}: installing apps was not allowed for GLORY OMSI (Settings → Apps → GLORY OMSI → Install unknown apps)."
 "METAR of {} (fetched at the start)":
   en: "METAR of {} (fetched at the start)"
 "the host plays on {theirs}, which is not installed here - install that map to meet the others":
@@ -3778,13 +3778,13 @@ _version: 2
 "Automatic ({size} here)":
   en: "Automatic ({size} here)"
 "This is openOMSI {version}":
-  en: "This is openOMSI {version}"
+  en: "This is GLORY OMSI {version}"
 "OMSI 2 was found.":
   en: "OMSI 2 was found."
 "This is not a complete OMSI 2 installation.":
   en: "This is not a complete OMSI 2 installation."
 "openOMSI plays the content of an OMSI 2 installation: the original game must be installed (Steam or another copy).":
-  en: "openOMSI plays the content of an OMSI 2 installation: the original game must be installed (Steam or another copy)."
+  en: "GLORY OMSI plays the content of an OMSI 2 installation: the original game must be installed (Steam or another copy)."
 "OMSI 2 was not found. Choose its folder below.":
   en: "OMSI 2 was not found. Choose its folder below."
 "The folder with Omsi.exe, maps and Vehicles. Left empty, the usual places are searched (Steam libraries, Wine bottles).":
@@ -4170,7 +4170,7 @@ _version: 2
 "via {stop}":
   en: "via {stop}"
 "openOMSI {version} is available":
-  en: "openOMSI {version} is available"
+  en: "GLORY OMSI {version} is available"
 "Sessions and servers are run by players, not by openOMSI. The host receives your driver name, network address, chat and voice, and may keep logs.":
   en: "Sessions and servers are run by players, not by openOMSI. The host receives your driver name, network address, chat and voice, and may keep logs."
 "As the host, your game receives your players' driver names, network addresses, chat and voice. You are responsible for what you keep of it, such as logs and bans.":
@@ -4178,7 +4178,7 @@ _version: 2
 "Community server":
   en: "Community server"
 "Run by openOMSI":
-  en: "Run by openOMSI"
+  en: "Run by GLORY OMSI"
 "Send servers an identifier for bans":
   en: "Send servers an identifier for bans"
 "Made from this computer's ID, different for each server owner, so servers cannot match you with each other. Some servers turn away players without it.":
@@ -4200,27 +4200,27 @@ _version: 2
 "Known to be broken":
   en: "Known to be broken"
 "Downloading openOMSI {version}":
-  en: "Downloading openOMSI {version}"
+  en: "Downloading GLORY OMSI {version}"
 "Installing openOMSI {version}":
-  en: "Installing openOMSI {version}"
+  en: "Installing GLORY OMSI {version}"
 "{done} of {total} from GitHub":
   en: "{done} of {total} from GitHub"
 "Looking for updates…":
   en: "Looking for updates…"
 "openOMSI {version} is the latest version.":
-  en: "openOMSI {version} is the latest version."
+  en: "GLORY OMSI {version} is the latest version."
 "Updated to openOMSI {version}":
-  en: "Updated to openOMSI {version}"
+  en: "Updated to GLORY OMSI {version}"
 "openOMSI {version} is installed: start it again yourself ({e}).":
-  en: "openOMSI {version} is installed: start it again yourself ({e})."
+  en: "GLORY OMSI {version} is installed: start it again yourself ({e})."
 "You have {current}. The launcher downloads the new version ({size}) from GitHub and Android installs it; openOMSI then starts again. Your mods and settings stay as they are.":
-  en: "You have {current}. The launcher downloads the new version ({size}) from GitHub and Android installs it; openOMSI then starts again. Your mods and settings stay as they are."
+  en: "You have {current}. The launcher downloads the new version ({size}) from GitHub and Android installs it; GLORY OMSI then starts again. Your mods and settings stay as they are."
 "You have {current}. The launcher downloads the new version ({size}) from GitHub, puts it in place of this one and starts again. Your mods and settings stay as they are.":
   en: "You have {current}. The launcher downloads the new version ({size}) from GitHub, puts it in place of this one and starts again. Your mods and settings stay as they are."
 "openOMSI {version} was not installed":
-  en: "openOMSI {version} was not installed"
+  en: "GLORY OMSI {version} was not installed"
 "openOMSI {version} is installed: start it again yourself.":
-  en: "openOMSI {version} is installed: start it again yourself."
+  en: "GLORY OMSI {version} is installed: start it again yourself."
 "The list of versions could not be read.":
   en: "The list of versions could not be read."
 "Versions cannot be installed here.":
@@ -4228,17 +4228,17 @@ _version: 2
 "No release to choose from":
   en: "No release to choose from"
 "openOMSI {version} is downloaded from GitHub and takes the place of this version; the launcher then starts again. Your mods, settings and saves stay as they are.":
-  en: "openOMSI {version} is downloaded from GitHub and takes the place of this version; the launcher then starts again. Your mods, settings and saves stay as they are."
+  en: "GLORY OMSI {version} is downloaded from GitHub and takes the place of this version; the launcher then starts again. Your mods, settings and saves stay as they are."
 "Update checks are turned off so that this version stays. To come back, choose the latest version in this list, or download it from GitHub if openOMSI {version} does not have this list yet.":
-  en: "Update checks are turned off so that this version stays. To come back, choose the latest version in this list, or download it from GitHub if openOMSI {version} does not have this list yet."
+  en: "Update checks are turned off so that this version stays. To come back, choose the latest version in this list, or download it from GitHub if GLORY OMSI {version} does not have this list yet."
 "Install openOMSI {version}":
-  en: "Install openOMSI {version}"
+  en: "Install GLORY OMSI {version}"
 "Install":
   en: "Install"
 "openOMSI {version} is installed":
-  en: "openOMSI {version} is installed"
-"Close the game first: openOMSI cannot be replaced while it runs.":
-  en: "Close the game first: openOMSI cannot be replaced while it runs."
+  en: "GLORY OMSI {version} is installed"
+"Close the game first: GLORY OMSI cannot be replaced while it runs.":
+  en: "Close the game first: GLORY OMSI cannot be replaced while it runs."
 "Another version is being installed.":
   en: "Another version is being installed."
 "Open the list of versions again.":
@@ -4545,8 +4545,8 @@ _version: 2
   en: "Speeds, distances and temperatures in the game's own texts"
 "Theme pack":
   en: "Theme pack"
-"The look of the menus, the panels and the loading screen: openOMSI's own, or one a mod or plugin brings":
-  en: "The look of the menus, the panels and the loading screen: openOMSI's own, or one a mod or plugin brings"
+"The look of the menus, the panels and the loading screen: GLORY OMSI's own, or one a mod or plugin brings":
+  en: "The look of the menus, the panels and the loading screen: GLORY OMSI's own, or one a mod or plugin brings"
 "Metric (km/h, km, °C)":
   en: "Metric (km/h, km, °C)"
 "British (mph, miles, yards, °C)":
@@ -4753,8 +4753,8 @@ _version: 2
   en: "Devices connected:"
 "No device connected yet":
   en: "No device connected yet"
-"A device that does not connect: allow openOMSI in this computer's firewall, and check that both are on the same network.":
-  en: "A device that does not connect: allow openOMSI in this computer's firewall, and check that both are on the same network."
+"A device that does not connect: allow GLORY OMSI in this computer's firewall, and check that both are on the same network.":
+  en: "A device that does not connect: allow GLORY OMSI in this computer's firewall, and check that both are on the same network."
 "Forget paired devices":
   en: "Forget paired devices"
 "Switch off":
@@ -4830,7 +4830,7 @@ _version: 2
 "stopping - saving the run...":
   en: "stopping - saving the run..."
 "Android asks whether to update openOMSI: press Update there. The app then starts again by itself.":
-  en: "Android asks whether to update openOMSI: press Update there. The app then starts again by itself."
+  en: "Android asks whether to update GLORY OMSI: press Update there. The app then starts again by itself."
 "CHAT  (in the game: the chat key, see Controls)":
   en: "CHAT  (in the game: the chat key, see Controls)"
 "no key bindings":
@@ -4968,7 +4968,7 @@ _version: 2
 "Camera −":
   en: "Camera −"
 "Check that both are on the same network, and allow openOMSI in the computer's firewall (Windows asks the first time).":
-  en: "Check that both are on the same network, and allow openOMSI in the computer's firewall (Windows asks the first time)."
+  en: "Check that both are on the same network, and allow GLORY OMSI in the computer's firewall (Windows asks the first time)."
 "Choose":
   en: "Choose"
 "Clear line":
@@ -5266,11 +5266,11 @@ _version: 2
 "Beta: every new version as soon as it is built, before it is tested. Back on Stable, the beta you have stays until a newer stable version comes out.":
   en: "Beta: every new version as soon as it is built, before it is tested. Back on Stable, the beta you have stays until a newer stable version comes out."
 "Welcome to openOMSI":
-  en: "Welcome to openOMSI"
+  en: "Welcome to GLORY OMSI"
 "Drive the buses of OMSI 2 wherever you are: its maps, its buses and its lines, at your fingertips.":
   en: "Drive the buses of OMSI 2 wherever you are: its maps, its buses and its lines, at your fingertips."
 "openOMSI plays the content of your own copy of OMSI 2 (Steam or another copy): the game itself is not included.":
-  en: "openOMSI plays the content of your own copy of OMSI 2 (Steam or another copy): the game itself is not included."
+  en: "GLORY OMSI plays the content of your own copy of OMSI 2 (Steam or another copy): the game itself is not included."
 "Get started":
   en: "Get started"
 "I already have it: choose the folder":
@@ -5278,7 +5278,7 @@ _version: 2
 "Copy OMSI 2 onto this device":
   en: "Copy OMSI 2 onto this device"
 "openOMSI needs the whole OMSI 2 folder of your computer: the one with Omsi.exe, maps and Vehicles in it.":
-  en: "openOMSI needs the whole OMSI 2 folder of your computer: the one with Omsi.exe, maps and Vehicles in it."
+  en: "GLORY OMSI needs the whole OMSI 2 folder of your computer: the one with Omsi.exe, maps and Vehicles in it."
 "On Steam: right-click OMSI 2, then Manage, then Browse local files.":
   en: "On Steam: right-click OMSI 2, then Manage, then Browse local files."
 "Free space":
@@ -5308,9 +5308,9 @@ _version: 2
 "Choose the folder":
   en: "Choose the folder"
 "Or copy it into openOMSI in the Files app: the drive is then no longer needed.":
-  en: "Or copy it into openOMSI in the Files app: the drive is then no longer needed."
+  en: "Or copy it into GLORY OMSI in the Files app: the drive is then no longer needed."
 "Open openOMSI in Files":
-  en: "Open openOMSI in Files"
+  en: "Open GLORY OMSI in Files"
 "OMSI 2 is there but not complete yet: is the copy still running?":
   en: "OMSI 2 is there but not complete yet: is the copy still running?"
 "Looking for OMSI 2: it is found by itself once the copy is done.":
@@ -6036,9 +6036,9 @@ _version: 2
 "Interior lights":
   en: "Interior lights"
 "Its log is in the openOMSI data folder (launcher.log).":
-  en: "Its log is in the openOMSI data folder (launcher.log)."
+  en: "Its log is in the GLORY OMSI data folder (launcher.log)."
 "Its log is in the openOMSI data folder (launcher.log); Microsoft Edge WebView2 {} is installed.":
-  en: "Its log is in the openOMSI data folder (launcher.log); Microsoft Edge WebView2 {} is installed."
+  en: "Its log is in the GLORY OMSI data folder (launcher.log); Microsoft Edge WebView2 {} is installed."
 "Key binding was not saved: {e}":
   en: "Key binding was not saved: {e}"
 "Kneeling: C (or Space) stands up again":
@@ -6893,8 +6893,8 @@ _version: 2
   en: "Tilt steering is switched in the game (the steering wheel button). A game controller (Xbox, PlayStation, MFi) works as soon as it is connected."
 "Key bindings":
   en: "Key bindings"
-"The keys of the game are OMSI's Inputs/keyboard.cfg: the openOMSI launcher of Windows and Linux sets them on its Controls page, which reads and writes the same file.":
-  en: "The keys of the game are OMSI's Inputs/keyboard.cfg: the openOMSI launcher of Windows and Linux sets them on its Controls page, which reads and writes the same file."
+"The keys of the game are OMSI's Inputs/keyboard.cfg: the GLORY OMSI launcher of Windows and Linux sets them on its Controls page, which reads and writes the same file.":
+  en: "The keys of the game are OMSI's Inputs/keyboard.cfg: the GLORY OMSI launcher of Windows and Linux sets them on its Controls page, which reads and writes the same file."
 "Anything put into this folder is installed by itself once it has finished copying.":
   en: "Anything put into this folder is installed by itself once it has finished copying."
 "No mods yet. Choose a folder or an archive.":
@@ -6902,7 +6902,7 @@ _version: 2
 "The original OMSI 2 was not found.":
   en: "The original OMSI 2 was not found."
 "Copy a complete OMSI 2 (the folder with Omsi.exe, maps and Vehicles) into openOMSI in the Files app (On My iPhone / iPad), or from a Mac's Finder over a cable, and choose it here. A copy on iCloud Drive or a USB drive can be chosen as well.":
-  en: "Copy a complete OMSI 2 (the folder with Omsi.exe, maps and Vehicles) into openOMSI in the Files app (On My iPhone / iPad), or from a Mac's Finder over a cable, and choose it here. A copy on iCloud Drive or a USB drive can be chosen as well."
+  en: "Copy a complete OMSI 2 (the folder with Omsi.exe, maps and Vehicles) into GLORY OMSI in the Files app (On My iPhone / iPad), or from a Mac's Finder over a cable, and choose it here. A copy on iCloud Drive or a USB drive can be chosen as well."
 "The OMSI 2 folder is the one with maps and Vehicles in it (any complete installation).":
   en: "The OMSI 2 folder is the one with maps and Vehicles in it (any complete installation)."
 "Version":
@@ -6920,9 +6920,9 @@ _version: 2
 "OMSI 2 not found":
   en: "OMSI 2 not found"
 "openOMSI finds and joins the multiplayer sessions of other players on your network, and lets your phone or tablet reach the remote cockpit once you switch it on.":
-  en: "openOMSI finds and joins the multiplayer sessions of other players on your network, and lets your phone or tablet reach the remote cockpit once you switch it on."
+  en: "GLORY OMSI finds and joins the multiplayer sessions of other players on your network, and lets your phone or tablet reach the remote cockpit once you switch it on."
 "openOMSI uses the microphone for voice chat in multiplayer, only while you hold a talk key (or with the open microphone) and only if you switch voice chat on. Nothing is recorded.":
-  en: "openOMSI uses the microphone for voice chat in multiplayer, only while you hold a talk key (or with the open microphone) and only if you switch voice chat on. Nothing is recorded."
+  en: "GLORY OMSI uses the microphone for voice chat in multiplayer, only while you hold a talk key (or with the open microphone) and only if you switch voice chat on. Nothing is recorded."
 "Tilt steering turns the bus's steering wheel with the device.":
   en: "Tilt steering turns the bus's steering wheel with the device."
 "Player {}":
@@ -6976,9 +6976,9 @@ _version: 2
 "Position {:.0}, {:.0}, {:.1}   tile {tx}_{ty}   heading {:.0} deg":
   en: "Position {:.0}, {:.0}, {:.1}   tile {tx}_{ty}   heading {:.0} deg"
 "The original OMSI 2 was not found.\n\nopenOMSI needs a complete installation of the original game (any version). Choose its folder in the launcher (Setup), or start once with --root \"/path/to/OMSI 2\", the folder with Omsi.exe, maps and Vehicles in it.\n\nMissing in {folder}: {missing}":
-  en: "The original OMSI 2 was not found.\n\nopenOMSI needs a complete installation of the original game (any version). Choose its folder in the launcher (Setup), or start once with --root \"/path/to/OMSI 2\", the folder with Omsi.exe, maps and Vehicles in it.\n\nMissing in {folder}: {missing}"
+  en: "The original OMSI 2 was not found.\n\nGLORY OMSI needs a complete installation of the original game (any version). Choose its folder in the launcher (Setup), or start once with --root \"/path/to/OMSI 2\", the folder with Omsi.exe, maps and Vehicles in it.\n\nMissing in {folder}: {missing}"
 "openOMSI cannot start":
-  en: "openOMSI cannot start"
+  en: "GLORY OMSI cannot start"
 "Panel under the cursor: mirror {} of {} ({side}), {:.0} x {:.0} px":
   en: "Panel under the cursor: mirror {} of {} ({side}), {:.0} x {:.0} px"
 "right":
@@ -7054,11 +7054,11 @@ _version: 2
 "{n} newer below":
   en: "{n} newer below"
 "openOMSI {} is out: it is downloaded in the background and installed when this session ends":
-  en: "openOMSI {} is out: it is downloaded in the background and installed when this session ends"
+  en: "GLORY OMSI {} is out: it is downloaded in the background and installed when this session ends"
 "openOMSI {} is downloaded: the launcher offers it when this session ends":
-  en: "openOMSI {} is downloaded: the launcher offers it when this session ends"
+  en: "GLORY OMSI {} is downloaded: the launcher offers it when this session ends"
 "openOMSI {} is downloaded: it is installed when this session ends":
-  en: "openOMSI {} is downloaded: it is installed when this session ends"
+  en: "GLORY OMSI {} is downloaded: it is installed when this session ends"
 "this map has no openomsi_weather.cfg":
   en: "this map has no openomsi_weather.cfg"
 "response has no valid temperature":
@@ -7527,10 +7527,10 @@ _version: 2
   en: "no home folder"
 "connection lost: closed by the host":
   en: "connection lost: closed by the host"
-"the host says: not this session (or the host's openOMSI is older and sends its mods unencrypted: both need the same version)":
-  en: "the host says: not this session (or the host's openOMSI is older and sends its mods unencrypted: both need the same version)"
+"the host says: not this session (or the host's GLORY OMSI is older and sends its mods unencrypted: both need the same version)":
+  en: "the host says: not this session (or the host's GLORY OMSI is older and sends its mods unencrypted: both need the same version)"
 "the host's openOMSI is older: both need the same version":
-  en: "the host's openOMSI is older: both need the same version"
+  en: "the host's GLORY OMSI is older: both need the same version"
 "the host could not prove it runs this session: its mods are not taken":
   en: "the host could not prove it runs this session: its mods are not taken"
 "its files make no valid list":
@@ -7776,9 +7776,9 @@ _version: 2
 "The folder {root} does not exist: choose the folder of the original OMSI 2 (with Omsi.exe, maps and Vehicles in it) under Setup.":
   en: "The folder {root} does not exist: choose the folder of the original OMSI 2 (with Omsi.exe, maps and Vehicles in it) under Setup."
 "The folder {root} is openOMSI's own folder, not OMSI 2's: choose the folder of the original game (with Omsi.exe in it) under Setup.":
-  en: "The folder {root} is openOMSI's own folder, not OMSI 2's: choose the folder of the original game (with Omsi.exe in it) under Setup."
+  en: "The folder {root} is GLORY OMSI's own folder, not OMSI 2's: choose the folder of the original game (with Omsi.exe in it) under Setup."
 "The folder {root} is not a complete OMSI 2 - it lacks {}. openOMSI plays on the original's stock content: choose the folder of a complete installation under Setup.":
-  en: "The folder {root} is not a complete OMSI 2 - it lacks {}. openOMSI plays on the original's stock content: choose the folder of a complete installation under Setup."
+  en: "The folder {root} is not a complete OMSI 2 - it lacks {}. GLORY OMSI plays on the original's stock content: choose the folder of a complete installation under Setup."
 "No depot bus {id}":
   en: "No depot bus {id}"
 "No depot service {kind}":
@@ -7804,7 +7804,7 @@ _version: 2
 "{folder} cannot be read":
   en: "{folder} cannot be read"
 "openOMSI is installed by the store here":
-  en: "openOMSI is installed by the store here"
+  en: "GLORY OMSI is installed by the store here"
 "No version is installed yet.":
   en: "No version is installed yet."
 "that player has left":
@@ -7812,17 +7812,17 @@ _version: 2
 "that player is no longer here: number taken by another connection ({now}); refresh the list":
   en: "that player is no longer here: number taken by another connection ({now}); refresh the list"
 "openOMSI {from} could not start on this computer.\n\nIt has updated itself to {to} and starts again now.":
-  en: "openOMSI {from} could not start on this computer.\n\nIt has updated itself to {to} and starts again now."
+  en: "GLORY OMSI {from} could not start on this computer.\n\nIt has updated itself to {to} and starts again now."
 "openOMSI {from} could not start on this computer.\n\nIt went back to {to}, which ran here, and starts again now. {from} will not be installed again, only a newer version.":
-  en: "openOMSI {from} could not start on this computer.\n\nIt went back to {to}, which ran here, and starts again now. {from} will not be installed again, only a newer version."
+  en: "GLORY OMSI {from} could not start on this computer.\n\nIt went back to {to}, which ran here, and starts again now. {from} will not be installed again, only a newer version."
 "The project lists openOMSI {from} as broken.\n\nIt was replaced by {to} and starts again now.":
-  en: "The project lists openOMSI {from} as broken.\n\nIt was replaced by {to} and starts again now."
+  en: "The project lists GLORY OMSI {from} as broken.\n\nIt was replaced by {to} and starts again now."
 "The project lists openOMSI {from} as broken: {why}.\n\nIt was replaced by {to} and starts again now.":
-  en: "The project lists openOMSI {from} as broken: {why}.\n\nIt was replaced by {to} and starts again now."
+  en: "The project lists GLORY OMSI {from} as broken: {why}.\n\nIt was replaced by {to} and starts again now."
 "openOMSI {version} could not start on this computer, and there is no newer or earlier version for it yet.\n\nIt tries once more in safe mode (simple graphics, no plugins).":
-  en: "openOMSI {version} could not start on this computer, and there is no newer or earlier version for it yet.\n\nIt tries once more in safe mode (simple graphics, no plugins)."
+  en: "GLORY OMSI {version} could not start on this computer, and there is no newer or earlier version for it yet.\n\nIt tries once more in safe mode (simple graphics, no plugins)."
 "openOMSI {version} does not start on this computer, and it could not heal itself.\n\nDownload the latest version: {url}\n\nThe start's log: {log}\nTo report it, attach a support package: openomsi --export-diagnostics support.json":
-  en: "openOMSI {version} does not start on this computer, and it could not heal itself.\n\nDownload the latest version: {url}\n\nThe start's log: {log}\nTo report it, attach a support package: openomsi --export-diagnostics support.json"
+  en: "GLORY OMSI {version} does not start on this computer, and it could not heal itself.\n\nDownload the latest version: {url}\n\nThe start's log: {log}\nTo report it, attach a support package: openomsi --export-diagnostics support.json"
 "Open the download page":
   en: "Open the download page"
 "OK":
@@ -7830,11 +7830,11 @@ _version: 2
 "Open the download page now?":
   en: "Open the download page now?"
 "The openOMSI launcher ({launcher}) was not found. It belongs in the same folder as the game ({folder}).\n\nPlease download openOMSI again and keep all of its files together.":
-  en: "The openOMSI launcher ({launcher}) was not found. It belongs in the same folder as the game ({folder}).\n\nPlease download openOMSI again and keep all of its files together."
+  en: "The GLORY OMSI launcher ({launcher}) was not found. It belongs in the same folder as the game ({folder}).\n\nPlease download GLORY OMSI again and keep all of its files together."
 "The openOMSI launcher ({launcher}) could not be started: {why}.":
-  en: "The openOMSI launcher ({launcher}) could not be started: {why}."
+  en: "The GLORY OMSI launcher ({launcher}) could not be started: {why}."
 "The openOMSI launcher ({launcher}) stopped right after it started ({why}).":
-  en: "The openOMSI launcher ({launcher}) stopped right after it started ({why})."
+  en: "The GLORY OMSI launcher ({launcher}) stopped right after it started ({why})."
 "Microsoft Edge WebView2 {version} is registered on this Windows, but its files are missing (removed by a clean-up tool?). Repair it: Settings > Apps > Installed apps > Microsoft Edge WebView2 Runtime > Modify > Repair, or install Microsoft's \"Evergreen Standalone Installer\" from https://developer.microsoft.com/microsoft-edge/webview2/":
   en: "Microsoft Edge WebView2 {version} is registered on this Windows, but its files are missing (removed by a clean-up tool?). Repair it: Settings > Apps > Installed apps > Microsoft Edge WebView2 Runtime > Modify > Repair, or install Microsoft's \"Evergreen Standalone Installer\" from https://developer.microsoft.com/microsoft-edge/webview2/"
 "Its log says: {error}":
@@ -7842,9 +7842,9 @@ _version: 2
 "Microsoft Edge WebView2 {version} is installed, so it is not missing.":
   en: "Microsoft Edge WebView2 {version} is installed, so it is not missing."
 "The openOMSI launcher shows its window with Microsoft Edge WebView2, which this Windows does not have yet.\n\nInstall it now with Microsoft's installer?":
-  en: "The openOMSI launcher shows its window with Microsoft Edge WebView2, which this Windows does not have yet.\n\nInstall it now with Microsoft's installer?"
+  en: "The GLORY OMSI launcher shows its window with Microsoft Edge WebView2, which this Windows does not have yet.\n\nInstall it now with Microsoft's installer?"
 "Its log is in the openOMSI data folder (launcher.log); Microsoft Edge WebView2 {version} is installed.":
-  en: "Its log is in the openOMSI data folder (launcher.log); Microsoft Edge WebView2 {version} is installed."
+  en: "Its log is in the GLORY OMSI data folder (launcher.log); Microsoft Edge WebView2 {version} is installed."
 "The launcher's window needs Microsoft Edge WebView2 (part of Windows 10 and 11; for older systems: https://developer.microsoft.com/microsoft-edge/webview2/).":
   en: "The launcher's window needs Microsoft Edge WebView2 (part of Windows 10 and 11; for older systems: https://developer.microsoft.com/microsoft-edge/webview2/)."
 "SteamOS does not include it. In Desktop Mode, in Konsole: sudo steamos-readonly disable, then sudo pacman -S webkit2gtk-4.1, then sudo steamos-readonly enable (a SteamOS update can remove it again). See docs/TROUBLESHOOTING.md.":
@@ -7916,7 +7916,7 @@ _version: 2
 "no address given":
   en: "no address given"
 "the answer is not an openOMSI server's":
-  en: "the answer is not an openOMSI server's"
+  en: "the answer is not an GLORY OMSI server's"
 "the host did not answer within {} seconds":
   en: "the host did not answer within {} seconds"
 "the server list could not be reached ({e})":
@@ -7938,11 +7938,11 @@ _version: 2
 "Could not check for updates: {e}.":
   en: "Could not check for updates: {e}."
 "openOMSI was not updated to {}: {e}":
-  en: "openOMSI was not updated to {}: {e}"
+  en: "GLORY OMSI was not updated to {}: {e}"
 "openOMSI {} could not be downloaded: {e}.":
-  en: "openOMSI {} could not be downloaded: {e}."
+  en: "GLORY OMSI {} could not be downloaded: {e}."
 "openOMSI was not updated to {}: the system's installer refused the package.":
-  en: "openOMSI was not updated to {}: the system's installer refused the package."
+  en: "GLORY OMSI was not updated to {}: the system's installer refused the package."
 "GitHub refused for now (too many requests from this address); it is tried again later":
   en: "GitHub refused for now (too many requests from this address); it is tried again later"
 "the server answered with an error ({code})":
@@ -7962,11 +7962,11 @@ _version: 2
 "the downloaded file is damaged (SHA-256 {got}, GitHub lists {want})":
   en: "the downloaded file is damaged (SHA-256 {got}, GitHub lists {want})"
 "the folder {} cannot be written. Put openOMSI in a folder of yours (or start it once as administrator) and update again":
-  en: "the folder {} cannot be written. Put openOMSI in a folder of yours (or start it once as administrator) and update again"
+  en: "the folder {} cannot be written. Put GLORY OMSI in a folder of yours (or start it once as administrator) and update again"
 "the folder {} cannot be written. Put openOMSI in a folder of yours and update again":
-  en: "the folder {} cannot be written. Put openOMSI in a folder of yours and update again"
+  en: "the folder {} cannot be written. Put GLORY OMSI in a folder of yours and update again"
 "macOS runs openOMSI from a temporary read-only copy. Move openOMSI.app into your Applications folder (or any folder), start it from there and update again":
-  en: "macOS runs openOMSI from a temporary read-only copy. Move openOMSI.app into your Applications folder (or any folder), start it from there and update again"
+  en: "macOS runs GLORY OMSI from a temporary read-only copy. Move openOMSI.app into your Applications folder (or any folder), start it from there and update again"
 "Pole {} is on the wire":
   en: "Pole {} is on the wire"
 "Pole {} is down on its hook":
@@ -8042,7 +8042,7 @@ _version: 2
 "OpenXR PCVR requires the DX12 graphics backend":
   en: "OpenXR PCVR requires the DX12 graphics backend"
 "the OpenXR headset and openOMSI are using different graphics adapters":
-  en: "the OpenXR headset and openOMSI are using different graphics adapters"
+  en: "the OpenXR headset and GLORY OMSI are using different graphics adapters"
 "OpenXR runtime did not return two stereo views":
   en: "OpenXR runtime did not return two stereo views"
 "OpenXR eye resolutions differ; this renderer needs matching eye sizes":
@@ -8484,7 +8484,7 @@ _version: 2
 "Add-ons":
   en: "Add-ons"
 "Projects made for openOMSI by others. Their own websites say what they do and how to get them.":
-  en: "Projects made for openOMSI by others. Their own websites say what they do and how to get them."
+  en: "Projects made for GLORY OMSI by others. Their own websites say what they do and how to get them."
 "No add-on yet":
   en: "No add-on yet"
 "The add-on list could not be loaded. Check the internet connection and try again.":
@@ -8820,7 +8820,7 @@ _version: 2
 "Discord: buttons to the website and the community":
   en: "Discord: buttons to the website and the community"
 "Get openOMSI":
-  en: "Get openOMSI"
+  en: "Get GLORY OMSI"
 "Join the Discord":
   en: "Join the Discord"
 "Somebody else has just taken this bus":
@@ -8943,9 +8943,9 @@ _version: 2
 "Its files, settings and saved data are deleted.":
   en: "Its files, settings and saved data are deleted."
 "Reviewed, open source plugins of the openOMSI plugin catalog.":
-  en: "Reviewed, open source plugins of the openOMSI plugin catalog."
+  en: "Reviewed, open source plugins of the GLORY OMSI plugin catalog."
 "Plugins run code in your game. The catalog's plugins are open source and read by the openOMSI maintainers before they are added; you can read the code first.":
-  en: "Plugins run code in your game. The catalog's plugins are open source and read by the openOMSI maintainers before they are added; you can read the code first."
+  en: "Plugins run code in your game. The catalog's plugins are open source and read by the GLORY OMSI maintainers before they are added; you can read the code first."
 "A profile keeps every key and every controller setting. Before each drive the launcher switches to the bus's own profile, or to the default one.":
   en: "A profile keeps every key and every controller setting. Before each drive the launcher switches to the bus's own profile, or to the default one."
 "Rename the profile":
@@ -9205,7 +9205,7 @@ _version: 2
 "{name} suggests plugins":
   en: "{name} suggests plugins"
 "The server suggests these plugins of the openOMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox.":
-  en: "The server suggests these plugins of the openOMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox."
+  en: "The server suggests these plugins of the GLORY OMSI plugin catalog. They are optional: you can play without them. They come from the catalog, never from the server, and run in the sandbox."
 "Not in the catalog, so not offered: {list}":
   en: "Not in the catalog, so not offered: {list}"
 "OMSI 2 from Steam":
@@ -9259,7 +9259,7 @@ _version: 2
 "Open in the Steam app":
   en: "Open in the Steam app"
 "The openOMSI launcher ({launcher}) could not open its window ({why}).":
-  en: "The openOMSI launcher ({launcher}) could not open its window ({why})."
+  en: "The GLORY OMSI launcher ({launcher}) could not open its window ({why})."
 "The launcher's log, to attach to a report: {log}":
   en: "The launcher's log, to attach to a report: {log}"
 "Play now with the game's own menu instead of the launcher?":
