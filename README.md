@@ -1,7 +1,7 @@
 # GLORY OMSI
 
 <p align="center">
-  <img src="assets/logos/glory-omsi-banner.jpg" alt="GLORY OMSI — золотой городской автобус, силуэт города и троллейбусные провода" width="100%">
+  <img src="assets/logos/glory-omsi-banner.svg" alt="GLORY OMSI — золотой городской автобус, силуэт города и троллейбусные провода" width="100%">
 </p>
 
 **GLORY OMSI** — поддерживаемая GLORY серверная редакция и форк проекта
