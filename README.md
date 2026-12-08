@@ -1,3 +1,17 @@
+# GLORY OpenOMSI Server
+
+A server-focused fork of [openOMSI](https://github.com/openOMSI-org/openOMSI), maintained by
+GLORY. The current development baseline and server-side voice research are documented in
+[GLORY_SERVER_DEVELOPMENT.md](GLORY_SERVER_DEVELOPMENT.md).
+
+**Working branch:** `main` · **Upstream baseline:** `46c72671646c97af9e57d2753406ab72efbfed0f`
+· **License:** AGPL-3.0-only (see [LICENSE](LICENSE)).
+
+This project retains the upstream source, history and attribution. Its initial focus is the
+dedicated server; the compatibility goal is to keep the original client unmodified.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logos/openomsi-wordmark-light.svg">
