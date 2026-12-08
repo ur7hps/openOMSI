@@ -15,7 +15,7 @@ struct OpenOMSIApp: App {
     }
 
     var body: some Scene {
-        WindowGroup("openOMSI") {
+        WindowGroup("GLORY OMSI") {
             LauncherRoot()
                 .environment(store)
                 .frame(minWidth: 1080, minHeight: 680)
