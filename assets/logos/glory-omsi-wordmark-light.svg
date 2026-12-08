@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title">
   <title id="title">GLORY OMSI</title>
   <rect width="900" height="180" rx="18" fill="none"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="middle">
-    <text x="450" y="112" font-size="104" letter-spacing="2" fill="#FFFFFF">GLORY <tspan fill="#F78034">OMSI</tspan></text>
-  </g>
+  <text x="450" y="112" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="2" text-anchor="middle" fill="#E3C16F">GLORY OMSI</text>
 </svg>
