@@ -1,6 +1,6 @@
-# openOMSI on iPhone, iPad and Mac
+# GLORY OMSI on iPhone, iPad and Mac
 
-openOMSI runs on iPhone, iPad and Mac with a launcher made for Apple's systems. This page covers getting OMSI 2 onto the device, where files go, how the launcher is laid out, and what is still missing. The developer part at the end explains how the apps are built and released.
+GLORY OMSI runs on iPhone, iPad and Mac with a launcher made for Apple's systems. This page covers getting OMSI 2 onto the device, where files go, how the launcher is laid out, and what is still missing. The developer part at the end explains how the apps are built and released.
 
 ## Requirements
 
@@ -14,25 +14,25 @@ One App ID covers iPhone, iPad and Mac, so one purchase covers all three.
 
 ## Put OMSI 2 on an iPhone or iPad
 
-The app's Documents folder is the content folder. The Files app shows it as **openOMSI**. On first start the launcher walks you through these ways:
+The app's Documents folder is the content folder. The Files app shows it as **GLORY OMSI**. On first start the launcher walks you through these ways:
 
 **From a Mac**
 
 1. Connect the iPhone or iPad to the Mac with a cable.
 2. In the Finder, select the device in the sidebar, then **Files**.
-3. Drag the OMSI 2 folder onto **openOMSI**.
+3. Drag the OMSI 2 folder onto **GLORY OMSI**.
 
 **From a Windows PC**
 
 1. Install **Apple Devices** from the Microsoft Store (or iTunes).
 2. Connect the device with a cable and open **Files** (File Sharing in iTunes).
-3. Drag the OMSI 2 folder onto **openOMSI**.
+3. Drag the OMSI 2 folder onto **GLORY OMSI**.
 
 **From a USB drive or iCloud Drive**
 
 1. Copy the OMSI 2 folder onto the drive and plug it in.
 2. In the launcher, choose the folder on the drive (**Setup**). The access is remembered for later starts.
-3. Or copy the folder into **openOMSI** in the Files app; then the drive is no longer needed.
+3. Or copy the folder into **GLORY OMSI** in the Files app; then the drive is no longer needed.
 
 The folder to copy is the one that holds `Omsi.exe`, `maps` and `Vehicles`. On Steam: right-click OMSI 2, then **Manage → Browse local files**. Name the copy `OMSI 2`. The launcher finds it by itself once the copy is complete, and warns if the folder is not a complete installation.
 
@@ -40,7 +40,7 @@ The folder to copy is the one that holds `Omsi.exe`, `maps` and `Vehicles`. On S
 
 | What | iPhone / iPad | Mac |
 |---|---|---|
-| OMSI 2, mods, screenshots | The app's Documents ("openOMSI" in Files) | The content folder beside the app, or `~/.openomsi/content` |
+| OMSI 2, mods, screenshots | The app's Documents ("GLORY OMSI" in Files) | The content folder beside the app, or `~/.openomsi/content` |
 | Settings, profiles, sessions | `Library/Application Support/openOMSI` inside the app | `~/.openomsi` |
 | `game.log` | `Library/Application Support/openOMSI` | `~/.openomsi` |
 | `crash.log` | The app's Documents | `~/.openomsi` |
