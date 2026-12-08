@@ -1,12 +1,12 @@
 # Getting started
 
-This page takes you from nothing to driving your first bus in openOMSI. Read it once from top to
+This page takes you from nothing to driving your first bus in GLORY OMSI. Read it once from top to
 bottom: it covers what you need, the download, the first start of the launcher and a first drive,
 key by key.
 
 ## What you need
 
-- **An installed copy of OMSI 2** (Steam or retail) with its stock content. openOMSI has no game
+- **An installed copy of OMSI 2** (Steam or retail) with its stock content. GLORY OMSI has no game
   content of its own: it plays the maps, buses and mods of your OMSI 2 folder. Without one it does
   not start. Your OMSI 2 folder is never written to.
 - A computer with Windows, macOS or Linux, a graphics card with Vulkan, DirectX 12, Metal or
@@ -33,9 +33,9 @@ Windows and macOS also have a portable `.zip`. Each release lists the checksums 
 
 ### Windows
 
-1. Run the `-setup.exe`. It installs openOMSI into your user folder
+1. Run the `-setup.exe`. It installs GLORY OMSI into your user folder
    (`%LOCALAPPDATA%\Programs\openOMSI`) with a Start menu entry. No administrator rights are needed.
-2. Start **openOMSI** from the Start menu.
+2. Start **GLORY OMSI** from the Start menu.
 3. If SmartScreen warns about an unknown app, choose **More info → Run anyway**.
 
 With the portable `.zip`, unpack it into a folder you can write to (Documents, a games folder, or
@@ -68,17 +68,17 @@ Android: [Android](ANDROID.md). iPhone, iPad and the Apple app: [iPhone, iPad an
   (or automatically, if you chose that under **Settings → General → Updates**). Running the newest
   `-setup.exe` again works too: it replaces the program in place. Mods, settings, saves and logs
   stay where they are.
-- **Uninstall on Windows.** Use **Settings → Apps → Installed apps → openOMSI → Uninstall**, or run
+- **Uninstall on Windows.** Use **Settings → Apps → Installed apps → GLORY OMSI → Uninstall**, or run
   `uninstall.exe` in the install folder (`unins000.exe` in an Inno Setup install). It removes the
   game and its shortcuts, but keeps `Mods` in the install folder and your data in
   `%USERPROFILE%\.openomsi`, so reinstalling does not lose them.
-- **Uninstall on macOS.** Quit openOMSI and move `openOMSI.app` to the Trash. Your data in
+- **Uninstall on macOS.** Quit GLORY OMSI and move `openOMSI.app` to the Trash. Your data in
   `~/.openomsi` is kept.
 - **Portable `.zip`.** Delete its folder; copy out anything you want to keep first.
 
 ## First start
 
-When openOMSI starts without arguments it opens the **launcher**: a window with a menu on the left
+When GLORY OMSI starts without arguments it opens the **launcher**: a window with a menu on the left
 and a page beside it.
 
 1. The launcher looks for OMSI 2 by itself (Steam libraries, the usual folders, Wine bottles).
@@ -115,7 +115,7 @@ The **Drive** page puts a drive together. Its look depends on the layout (Big Ma
 
 ## Getting the bus moving
 
-openOMSI uses the **W A S D + arrows** keys by default: **W** or **Up** is the throttle, **S** or
+GLORY OMSI uses the **W A S D + arrows** keys by default: **W** or **Up** is the throttle, **S** or
 **Down** the brake, **A** and **D** steer. The other keys are OMSI 2's own.
 
 If you chose **Bus ready to go**, skip to step 4.
