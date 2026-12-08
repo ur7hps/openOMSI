@@ -1,6 +1,6 @@
 # Building from source
 
-This page is for contributors who want to build openOMSI themselves. To play, download a
+This page is for contributors who want to build GLORY OMSI themselves. To play, download a
 beta or a stable release from the [Releases](https://github.com/openOMSI-org/openOMSI/releases)
 page instead.
 
@@ -172,7 +172,7 @@ runs in a web view over the game's window. The build uses the `android` Cargo pr
 without debug info).
 
 The APK is signed with `android/debug.keystore`; the script makes one when it is missing. With
-`OPENOMSI_PR=<number>` the build is a separate app, "openOMSI PR #N", that installs beside the
+`OPENOMSI_PR=<number>` the build is a separate app, "GLORY OMSI PR #N", that installs beside the
 release.
 
 ### Apple
