@@ -159,7 +159,7 @@ function Servers() {
   return html`<div class="stack servers-page">
     <${PageHead} title="Servers" text="Manage server addresses and lists. Select a server, then choose your bus on Drive." actions=${html`
       <button type="button" class="btn" aria-haspopup="dialog" onClick=${() => { setError(''); setAdding(true); }}><${Icon} name="globe" />${t('Use a server address')}</button>`} />
-    <p class="muted small" style="margin:0">${t("Sessions and servers are run by players, not by openOMSI. The host receives your driver name, network address, chat and voice, and may keep logs.")}</p>
+    <p class="muted small" style="margin:0">${t("Sessions and servers are run by players, not by GLORY OMSI. The host receives your driver name, network address, chat and voice, and may keep logs.")}</p>
     <${Tabs} value=${tab} options=${[['saved', 'Saved servers'], ['public', 'Public servers']]} onChange=${setTab} />
     <div hidden=${tab !== 'public'}><${PublicServers} onJoin=${joinPublic} onAdd=${(e) => { if (list && !list.some((y) => y.address === e.address)) { save([...list, { name: e.covered ? '' : e.name, address: e.address }]); ask(e.address); } }} /></div>
     ${suggest && html`<${ServerPlugins} server=${suggest.i?.name || suggest.x.name || suggest.x.address} missing=${suggest.missing} unknown=${suggest.unknown} onClose=${() => setSuggest(null)} onJoin=${() => { const s = suggest; setSuggest(null); join(s.x, s.i, true); }} />`}
