@@ -1,10 +1,10 @@
 # Architecture
 
-This page maps the openOMSI code for contributors: which crate does what, how a frame runs, and
+This page maps the GLORY OMSI code for contributors: which crate does what, how a frame runs, and
 how content files become a picture. It then covers the deeper topics: memory, coordinate frames,
 the layering rules, the start guard and the known debt.
 
-openOMSI follows the unit structure of the original Delphi program, so every subsystem has an
+GLORY OMSI follows the unit structure of the original Delphi program, so every subsystem has an
 obvious counterpart. It replaces the original's architecture where that was limited: 64-bit,
 loading and tessellation on a worker pool, a modern renderer, and (as the aim) no global mutable
 state. How a behaviour-preserving change is checked is in [Refactor checks](REFACTOR_CHECKS.md);
