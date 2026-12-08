@@ -6,7 +6,7 @@ launcher and its settings see [Launcher and settings](LAUNCHER.md).
 
 ## Driving keys
 
-openOMSI keeps OMSI 2's keys (`Inputs/keyboard.cfg`) and adds a few of its own. On top of them a
+GLORY OMSI keeps OMSI 2's keys (`Inputs/keyboard.cfg`) and adds a few of its own. On top of them a
 **driving keys preset** puts the throttle, brake and steering where most players reach for them.
 Choose it in **Settings → Driving → Driving keys** (or `--drive-keys` on the command line).
 
@@ -36,7 +36,7 @@ To change any key, open the launcher's **Controls** page (see
 
 ## Keys
 
-The tables list the default keys: OMSI 2's own `keyboard.cfg` plus openOMSI's additions. "Num"
+The tables list the default keys: OMSI 2's own `keyboard.cfg` plus GLORY OMSI's additions. "Num"
 means the numeric keypad. A bus can use only some of them, and a mod bus may add its own.
 
 ### Driving
@@ -354,7 +354,7 @@ than the front one. In an articulated bus each section carries its own riders.
 - In `settings.cfg`, `passenger_weight_fixed=1` gives everybody **Passenger weight** whatever
   their file says, and `passenger_weight_spread` (percent) varies each person's weight either
   way by up to that much, the same for one person for the whole ride.
-- The setting is off by default: the bus then weighs what its `.bus` file says, as openOMSI has
+- The setting is off by default: the bus then weighs what its `.bus` file says, as GLORY OMSI has
   always done, whoever rides.
 - It applies to the bus you drive. Timetable (AI) buses keep their file's weight.
 
