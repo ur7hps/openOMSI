@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">GLORY OMSI</title>
+  <desc id="desc">A gold city bus on a dark navy background, with a golden city skyline, trolley wires and the GLORY OMSI wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#12263c"/>
+      <stop offset=".55" stop-color="#081626"/>
+      <stop offset="1" stop-color="#050d18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.92" y2="1">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset=".22" stop-color="#f6d985"/>
+      <stop offset=".55" stop-color="#e3c16f"/>
+      <stop offset=".82" stop-color="#c49338"/>
+      <stop offset="1" stop-color="#f7dc8d"/>
+    </linearGradient>
+    <linearGradient id="busGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8dfa0"/>
+      <stop offset=".32" stop-color="#e3b94f"/>
+      <stop offset=".75" stop-color="#a87525"/>
+      <stop offset="1" stop-color="#f3d37d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fb0c5"/>
+      <stop offset=".25" stop-color="#29485f"/>
+      <stop offset="1" stop-color="#071624"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a87525" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#f4d57c"/>
+      <stop offset=".65" stop-color="#e3b64f"/>
+      <stop offset="1" stop-color="#a87525" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="400" rx="22" fill="url(#bg)"/>
+  <path d="M22 22H1178V378H22Z" fill="none" stroke="#e3c16f" stroke-opacity=".2" stroke-width="2" rx="20"/>
+
+  <!-- Distant city -->
+  <g fill="#0b1c2b" stroke="#bd984e" stroke-opacity=".62" stroke-width="2">
+    <path d="M370 174V128h35v-24h22v70z"/>
+    <path d="M424 174V112h28V86h18v26h28v62z"/>
+    <path d="M500 174V133h22v-45h23v45h25v41z"/>
+    <path d="M565 174V116h32V82h18v34h25v58z"/>
+    <path d="M643 174V97h25V73h16v24h26v77z"/>
+    <path d="M710 174V128h22V98h27v30h27v46z"/>
+    <path d="M786 174V112h29V89h22v23h31v62z"/>
+    <path d="M868 174V133h24v-34h23v34h30v41z"/>
+    <path d="M949 174V119h34V92h18v27h29v55z"/>
+    <path d="M1030 174V137h23v-24h31v24h26v37z"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="3" opacity=".8">
+    <path d="M605 82V57h8V39h8v18h8v25"/>
+    <path d="M654 97V70h8V52h8v18h8v27"/>
+    <path d="M1000 92V65h8V48h8v17h8v27"/>
+    <path d="M390 145h26M444 131h42M526 151h39M582 138h58M729 147h52M887 150h46M963 137h57M1045 151h42"/>
+  </g>
+  <g fill="#e3c16f" opacity=".9">
+    <circle cx="613" cy="68" r="3"/><circle cx="662" cy="80" r="3"/><circle cx="1008" cy="77" r="3"/>
+    <circle cx="457" cy="106" r="2"/><circle cx="539" cy="119" r="2"/><circle cx="821" cy="105" r="2"/>
+    <circle cx="973" cy="112" r="2"/><circle cx="1080" cy="129" r="2"/>
+  </g>
+
+  <!-- Trolley wires -->
+  <g fill="none" stroke="#e3c16f" stroke-width="3" stroke-linecap="round" opacity=".85">
+    <path d="M760 38L1168 93"/>
+    <path d="M802 22L1181 70"/>
+    <path d="M825 26L825 127M1020 52L1020 144M1125 67L1125 146"/>
+  </g>
+
+  <!-- Golden arc -->
+  <path d="M36 222C76 82 193 35 324 55C370 62 406 78 449 103" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M42 234C83 104 192 61 306 74" fill="none" stroke="#fff0b8" stroke-opacity=".55" stroke-width="2"/>
+
+  <!-- Bus shadow -->
+  <ellipse cx="204" cy="320" rx="176" ry="17" fill="#000" opacity=".52" filter="url(#shadow)"/>
+
+  <!-- City bus, front three-quarter view -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M52 265L70 174Q75 146 105 133L259 105Q287 101 307 122L357 183Q367 195 367 215V280Q367 302 345 307L103 332Q77 334 65 314Z"
+          fill="url(#busGold)" stroke="#ffdf91" stroke-width="4"/>
+    <path d="M70 174Q76 149 105 137L258 110Q280 107 296 124L304 189L70 219Z"
+          fill="#0b1a29" stroke="#e3c16f" stroke-width="3"/>
+    <path d="M84 178Q90 155 112 149L176 137L171 206L77 218Z" fill="url(#glass)" stroke="#bd984e" stroke-width="2"/>
+    <path d="M184 136L254 123Q273 120 287 136L297 188L180 204Z" fill="url(#glass)" stroke="#bd984e" stroke-width="2"/>
+    <path d="M305 132L343 181Q350 191 351 207L351 272L307 277Z" fill="url(#glass)" stroke="#f1d17a" stroke-width="3"/>
+    <path d="M307 190L352 205" stroke="#e3c16f" stroke-width="3"/>
+    <path d="M304 205L353 219" stroke="#e3c16f" stroke-width="2"/>
+    <path d="M76 229L300 201L300 282L86 307Z" fill="#13283a" stroke="#e3c16f" stroke-width="3"/>
+    <path d="M91 237L150 230V282L91 290Z" fill="url(#glass)" stroke="#b48b45" stroke-width="2"/>
+    <path d="M159 228L219 221V275L159 281Z" fill="url(#glass)" stroke="#b48b45" stroke-width="2"/>
+    <path d="M228 219L287 212V269L228 275Z" fill="url(#glass)" stroke="#b48b45" stroke-width="2"/>
+    <path d="M78 310L302 285L354 281" fill="none" stroke="#ffe8aa" stroke-width="6"/>
+    <path d="M80 318L300 297L348 293" fill="none" stroke="#94651f" stroke-width="4"/>
+    <path d="M307 281L355 277" fill="none" stroke="#fff0b8" stroke-width="5"/>
+    <path d="M320 292L345 289" stroke="#fff0b8" stroke-width="3"/>
+    <path d="M76 219L61 269" stroke="#ffdf91" stroke-width="4"/>
+    <path d="M74 269L89 264" stroke="#fff0b8" stroke-width="5"/>
+    <path d="M329 229L350 233" stroke="#fff0b8" stroke-width="5"/>
+    <path d="M333 245L350 249" stroke="#e3c16f" stroke-width="4"/>
+    <path d="M78 297L94 295M297 287L312 285" stroke="#fff1ba" stroke-width="4"/>
+    <path d="M88 310L84 322M291 299L288 313" stroke="#d3a64f" stroke-width="4"/>
+    <path d="M108 327L120 325" stroke="#fff0b8" stroke-width="3"/>
+    <path d="M265 309L279 307" stroke="#fff0b8" stroke-width="3"/>
+    <path d="M101 155L111 151M190 140L201 138M317 150L333 170" stroke="#fff" stroke-opacity=".42" stroke-width="3"/>
+  </g>
+
+  <!-- Wheels -->
+  <g>
+    <ellipse cx="139" cy="311" rx="29" ry="37" fill="#050a10" stroke="#bd984e" stroke-width="4"/>
+    <ellipse cx="139" cy="311" rx="14" ry="22" fill="#5b6670" stroke="#e3c16f" stroke-width="3"/>
+    <ellipse cx="139" cy="311" rx="5" ry="9" fill="#d9b866"/>
+    <ellipse cx="292" cy="296" rx="26" ry="34" fill="#050a10" stroke="#bd984e" stroke-width="4"/>
+    <ellipse cx="292" cy="296" rx="13" ry="20" fill="#5b6670" stroke="#e3c16f" stroke-width="3"/>
+    <ellipse cx="292" cy="296" rx="5" ry="8" fill="#d9b866"/>
+  </g>
+
+  <!-- Main wordmark -->
+  <text x="414" y="235" fill="url(#gold)" stroke="#5d3d0e" stroke-width="1.5" paint-order="stroke"
+        font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="101" font-style="italic"
+        font-weight="900" letter-spacing="-2">GLORY</text>
+  <text x="414" y="326" fill="url(#gold)" stroke="#5d3d0e" stroke-width="1.5" paint-order="stroke"
+        font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="86" font-style="italic"
+        font-weight="900" letter-spacing="1">OMSI</text>
+  <path d="M412 345H1124" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M414 352H876" stroke="#fff0b8" stroke-opacity=".38" stroke-width="1.5"/>
+  <text x="884" y="359" fill="#c6d0dc" font-family="Arial, Helvetica, sans-serif"
+        font-size="16" letter-spacing="4">TRANSPORT SIMULATION</text>
+
+  <!-- Road sweep -->
+  <path d="M20 365C235 321 416 353 624 363C829 373 1015 363 1182 340" fill="none" stroke="url(#road)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M35 380C271 341 421 370 635 378C858 386 1038 375 1172 357" fill="none" stroke="#e3c16f" stroke-opacity=".34" stroke-width="2"/>
+</svg>
