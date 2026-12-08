@@ -1,12 +1,12 @@
 # Mods
 
-How to install buses, maps and scenery for openOMSI, where they go, which file wins when two
+How to install buses, maps and scenery for GLORY OMSI, where they go, which file wins when two
 mods have the same one, and the small object editor inside the game. Making your own content is
 covered in [Modding overview](MODDING.md).
 
 ## The content folder
 
-openOMSI never writes to your OMSI 2 folder. Mods go into a **content folder** of its own:
+GLORY OMSI never writes to your OMSI 2 folder. Mods go into a **content folder** of its own:
 
 - beside the game (beside `openOMSI.app` on macOS);
 - or `~/.openomsi/content` when that place cannot be written to (for example under Program
