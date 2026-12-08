@@ -1,6 +1,6 @@
 # Dedicated server
 
-A dedicated server hosts an openOMSI multiplayer session that stays on, with no player at the machine.
+A dedicated server hosts an GLORY OMSI multiplayer session that stays on, with no player at the machine.
 This page is for server owners: setup, every `server.cfg` key, administration, bans and the public server list.
 To join a server as a player, see [Playing together](MULTIPLAYER.md).
 
@@ -208,7 +208,7 @@ The address is shown to whoever asks the server's status.
 | `share_positions` | `0` | `GET /players` on the web port tells anyone the players' names, buses, lines and positions ([below](#web-endpoints)). |
 | `share_ai` | `0` | `GET /buses` on the web port tells anyone where the AI timetable buses are, with line, tour, trip and destination ([below](#web-endpoints)). No player data. |
 | `allow_player_teleport` | `0` | `1`: every player may teleport their **own** bus (F4 map, navigator map, start points). `0`: only admins and moderators. It never moves another player. |
-| `plugins` | empty | Plugins of the openOMSI plugin catalog the server suggests, by their catalog ids, separated by `;` ([below](#suggested-plugins)). |
+| `plugins` | empty | Plugins of the GLORY OMSI plugin catalog the server suggests, by their catalog ids, separated by `;` ([below](#suggested-plugins)). |
 
 #### Allowed buses
 
@@ -222,7 +222,7 @@ Slashes or backslashes and any case are fine.
 
 #### Suggested plugins
 
-`plugins = speed-warning; org.example.dispatcher` names plugins of the [openOMSI plugin catalog](PLUGINS.md#distributing-a-plugin) that suit the server: a dispatcher, a fare system, a radio. The server's status page tells their ids, and nothing else of them.
+`plugins = speed-warning; org.example.dispatcher` names plugins of the [GLORY OMSI plugin catalog](PLUGINS.md#distributing-a-plugin) that suit the server: a dispatcher, a fare system, a radio. The server's status page tells their ids, and nothing else of them.
 
 - When a player selects the server in the launcher, the launcher looks the ids up in the catalog and shows the plugins the player does not have, with the catalog's own name, author, licence, description and a link to the code. The player may install each one, or go on without them.
 - They are installed from the catalog, never from the server: a server sends no plugin code at all, and an id the catalog does not have is only named, never offered.
@@ -280,7 +280,7 @@ Old keys `voice_server_uid`, `voice_channel` and `voice_channel_password` are ig
 | Key | Default | What it sets |
 |---|---|---|
 | `public_server` | `0` | `1`: list the server in the public server list ([Public server list](#public-server-list)). |
-| `public_list_url` | empty | The list service's `https://` address. Empty: openOMSI's own. Not in the written file. |
+| `public_list_url` | empty | The list service's `https://` address. Empty: GLORY OMSI's own. Not in the written file. |
 | `owner_bans` | empty | The owner's ban list file, shared by all your sessions. Empty: `~/.openomsi/bans-owner.json`. |
 | `require_hardware_id` | `0` | `1`: turn away players whose game sends no machine identifier. |
 
@@ -566,7 +566,7 @@ The game sends SHA-256 over the machine's own ID and that realm, cut to 128 bits
 
 `public_server = 1` lists the server in the launcher's **Servers → Public servers** tab.
 
-1. The server registers with the list service (`public_list_url`, by default openOMSI's own).
+1. The server registers with the list service (`public_list_url`, by default GLORY OMSI's own).
 2. The service fetches the server's `GET /status` and looks for a challenge it gave. So the web port or the tunnel must be reachable from the internet. The tunnel is the sure way.
 3. Once found, the server is listed. It says it is alive every minute and is dropped three minutes after the last time.
 
@@ -718,7 +718,7 @@ Tell your players what is kept, for example in the `motd`. `server.cfg` lists th
 Voice is passed on and never recorded or decoded.
 A game hosting from the launcher cuts addresses in `game.log` the same way. Before a crash report becomes a GitHub issue, the launcher also removes the account's folder and name and the driver's name.
 
-The server prints at start that you run it, not openOMSI: you are responsible for the data players send it and what you keep.
+The server prints at start that you run it, not GLORY OMSI: you are responsible for the data players send it and what you keep.
 
 ## Troubleshooting
 
@@ -759,5 +759,5 @@ More flags are in [Command line](COMMAND_LINE.md).
 
 ## License
 
-openOMSI is released under the GNU Affero General Public License, version 3 only (`LICENSE`).
+GLORY OMSI is released under the GNU Affero General Public License, version 3 only (`LICENSE`).
 Its launcher preview encodes pictures with [jpeg-encoder](https://crates.io/crates/jpeg-encoder): this software is based in part on the work of the Independent JPEG Group.
