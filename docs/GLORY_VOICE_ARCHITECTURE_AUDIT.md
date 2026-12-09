@@ -75,3 +75,18 @@ The sound-event transport is not a generic server-to-client audio transport, so 
 The voice transport remains the only existing generic path for synthesized speech. Its stock-client behavior is decisive: Nearby is spatial and requires a speaker position; Radio is session-wide but applies the radio DSP. A server-side synthetic walker pose may provide a Nearby source position through the existing pose field, but that only makes the announcement spatially audible within the configured range; it does not make it session-wide. This candidate still needs an end-to-end test with an unchanged client before implementation is claimed.
 
 No program code has been changed as part of this additional audit.
+
+## Server-side Nearby prototype: exact remaining constraints
+
+The current offscreen LAN loop constructs `LanInput` with `walker: None` (in `crates/omsi-app/src/offscreen/step.rs`). `tick_send` copies that field into the host's `Pose`, and the host's `voice_tick` derives its Nearby source position from that pose. A dedicated server therefore currently has no Nearby source position.
+
+A synthetic `omsi_net::Walker` could technically supply that position without changing the client protocol. The receiving client resolves a Nearby speaker through the host's replicated pose (`voice_chat::place_of`); if that pose has a walker, it computes distance and plays the ordinary Nearby stream without the Radio DSP path.
+
+However, this is not yet a valid all-player announcement solution:
+
+- The synthetic walker would be the host's replicated player figure. The client LAN view may render it as a visible person at the chosen location; hiding that figure without client changes has not been established.
+- Nearby relay recipient selection and client-side gain both use the same source position and the configured range. The supported range is capped at 1000 m; listeners outside it do not receive/hear the announcement.
+- The server currently constructs the offscreen LAN frame with `walker: None`; there is no dedicated server Piper/voice worker wired into the loop. The existing Opus encoder is available in `omsi_voice::codec::Encoder`, and `LanSession::voice_send` can originate frames as host ID 1, but paced PCM framing, join-event queuing, and TTS invocation still need implementation.
+- The regular client voice listener path must be enabled by the client and the session's voice policy. This is not a forced audio channel independent of the player's voice settings.
+
+Consequently, a synthetic-walker Nearby test is technically plausible for a bounded-radius prototype, but cannot honestly be described as clean audio to every connected player across an arbitrary map. Do not enable it on production servers until the avatar visibility, actual client reception, voice-listener policy, and range behavior have been tested end to end. The no-client-changes requirement remains intact.
