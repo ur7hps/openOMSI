@@ -55,3 +55,23 @@ Relevant source: `crates/omsi-voice/src/codec.rs` and `crates/omsi-app/Cargo.tom
 - No server announcement queue or dispatcher trigger has been implemented.
 
 The findings above are based on reading the current source on `main`; they are not a claim that the end-to-end announcement feature already works.
+
+## Additional audit: the existing synchronized-sound mechanism
+
+The repository does have a second sound-related transport, but it is not an audio stream:
+
+- `omsi_net::sounds::Event` contains an AI vehicle ID, bus path, trigger name, optional replacement file path, and sound-curve values. It does not contain PCM, WAV bytes, or an encoded audio payload.
+- `LanGame::publish_vehicle_sounds` captures trigger events produced by a vehicle's own scripts and publishes those events.
+- On the receiving client, `sound_sync::apply_player` / `apply_ai_sounds` applies the event to the matching remote vehicle. The view then runs the vehicle's existing `SoundSet`.
+- A `(T.F.)` file override is resolved locally relative to that vehicle's sound-config directory by `SoundSet::play_file_trigger`. The file itself is not transferred by this event.
+- The sound set must already contain an entry listening to the named trigger. The client must also have access to the corresponding local sound file. This mechanism therefore cannot, by itself, deliver an arbitrary Piper recording to every stock client.
+
+Relevant sources: `crates/omsi-net/src/sounds.rs`, `crates/omsi-lan/src/game/sound_sync.rs`, and `crates/omsi-audio/src/soundset.rs`.
+
+## Updated conclusion
+
+The sound-event transport is not a generic server-to-client audio transport, so it is not a safe basis for a universal welcome announcement. Reusing it would require a known vehicle sound trigger and a sound asset already available to each client; it would also play as that vehicle's configured sound, with its normal spatial/audio behavior.
+
+The voice transport remains the only existing generic path for synthesized speech. Its stock-client behavior is decisive: Nearby is spatial and requires a speaker position; Radio is session-wide but applies the radio DSP. A server-side synthetic walker pose may provide a Nearby source position through the existing pose field, but that only makes the announcement spatially audible within the configured range; it does not make it session-wide. This candidate still needs an end-to-end test with an unchanged client before implementation is claimed.
+
+No program code has been changed as part of this additional audit.
