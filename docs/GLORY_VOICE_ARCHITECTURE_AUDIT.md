@@ -90,3 +90,15 @@ However, this is not yet a valid all-player announcement solution:
 - The regular client voice listener path must be enabled by the client and the session's voice policy. This is not a forced audio channel independent of the player's voice settings.
 
 Consequently, a synthetic-walker Nearby test is technically plausible for a bounded-radius prototype, but cannot honestly be described as clean audio to every connected player across an arbitrary map. Do not enable it on production servers until the avatar visibility, actual client reception, voice-listener policy, and range behavior have been tested end to end. The no-client-changes requirement remains intact.
+
+## Join-triggered server announcement (requested behavior)
+
+The requested behavior is a server-originated announcement when a new player is admitted: no bot, no nearby player/avatar, no separate external voice connection. The admission hook is the new-peer branch in `crates/omsi-net/src/lib.rs`, `on_hello`: after the new `Peer` is inserted, the host logs the join and calls `notice(...)` (around lines 3492-3511). That is the correct place to enqueue one announcement per genuinely new admission; the reconnect/duplicate-HELLO path must not enqueue duplicates.
+
+The host already has a generic voice relay, but it is not a general-purpose server audio broadcast independent of client voice settings:
+- The host sends frames as host speaker ID 1 through `LanSession::voice_send`.
+- The relay forwards voice only to peers that have registered as voice listeners (`voice_listeners`, populated by the client's `voice?` request); voice-disabled clients are not recipients.
+- Radio reaches all registered listeners, but the stock client unconditionally applies `RadioVoice::process` to every Radio stream, including filtering, compression, saturation and hiss.
+- Nearby is played without the radio DSP, but relay recipient selection and the receiving client's gain require a real source position and use the spatial range. A server with no walker has no source position; adding a synthetic walker advertises a server avatar/figure, which the requested behavior explicitly does not want.
+
+Therefore the exact requested combination — server-originated, clean non-radio voice, session-wide, no avatar/bot, and independent of a client's voice-chat setting — is not supported by the current stock client protocol/playback path. Achieving it requires a client playback change (a server-announcement stream/channel that bypasses Radio DSP and does not require a spatial speaker), plus the server-side join queue and TTS/Opus sender. No code change to the client is being proposed without explicit approval; the existing server-only path cannot truthfully promise that behavior.
