@@ -741,7 +741,35 @@ impl Settings {
         self.ui_theme == "light"
     }
     pub(crate) fn phone() -> Self {
-        Self { msaa: 2, anisotropy: 4, ssao: false, shadow_size: 1024, mirror_size: 128, max_fps: 60, max_obj_dist: 900.0, pax_density: 0.7, navigator_corner: "top-center".into(), ..Self::desktop() }
+        // A conservative baseline for ARM phones with a mobile GPU. In particular, do not
+        // inherit the desktop's expensive weather, foliage and traffic defaults. Keep this
+        // as defaults only: explicit choices in settings.cfg still win.
+        Self {
+            msaa: 1,
+            anisotropy: 2,
+            ssao: false,
+            shadow_size: 512,
+            mirror_size: 64,
+            mirror_refresh: "eco".into(),
+            max_fps: 30,
+            max_obj_dist: 500.0,
+            min_obj_size: 0.020,
+            render_scale: 0.75,
+            pax_density: 0.5,
+            ai_max_scheduled: 8,
+            ai_max_parked: 12,
+            ai_max_humans: 80,
+            clouds: false,
+            cloud_quality: "low".into(),
+            rain_quality: "low".into(),
+            puddles: "off".into(),
+            volumetric_fog: false,
+            windy_trees: false,
+            detailed_trees: false,
+            procedural_dirt: false,
+            navigator_corner: "top-center".into(),
+            ..Self::desktop()
+        }
     }
     /// The defaults of a computer.
     fn desktop() -> Self {
