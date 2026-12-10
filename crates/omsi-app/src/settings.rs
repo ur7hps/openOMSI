@@ -752,6 +752,9 @@ impl Settings {
             mirror_size: 64,
             mirror_refresh: "eco".into(),
             max_fps: 30,
+            // Helio G90T has multiple CPU cores: keep traffic, people and scenery-script
+            // stepping off the render thread to reduce frame-time spikes while driving.
+            sim_thread: true,
             max_obj_dist: 500.0,
             min_obj_size: 0.020,
             render_scale: 0.75,
